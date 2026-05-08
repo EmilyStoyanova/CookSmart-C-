@@ -1,4 +1,3 @@
-# CookSmart-C-
 # Recipe & Nutrition Calculator (C++)
 
 ## Overview
