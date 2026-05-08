@@ -1,0 +1,12 @@
+Pancakes
+3
+Milk 200
+Egg 100
+Flour 150
+
+Omelette
+3
+Egg 150
+Milk 50
+Cheese 80
+
